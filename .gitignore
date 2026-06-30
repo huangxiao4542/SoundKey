@@ -1,0 +1,44 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+out/
+dist/
+
+# Electron-vite cache
+.vite/
+
+# macOS
+.DS_Store
+*.DS_Store
+
+# Logs
+*.log
+npm-debug.log*
+
+# Runtime / temp
+*.pid
+*.seed
+
+# Test coverage
+coverage/
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Env / secrets
+.env
+.env.*
+
+# Native addons build artifacts
+build/
+*.node
+
+# Resources - large files not needed in repo
+resources/models/
+resources/icon.iconset/
+resources/_*.py
+resources/_*.png

@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1C1C2E"/>
+      <stop offset="100%" stop-color="#2D2B55"/>
+    </linearGradient>
+    <linearGradient id="micGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#C4B5FD"/>
+      <stop offset="100%" stop-color="#7C3AED"/>
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="8" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <!-- 透明底，图标内容缩至75%，居中，留白边距约128px四周 -->
+  <!-- 工作区: 从(128,128)到(896,896)，即768x768 -->
+  <!-- 内容中心: 512,512 -->
+
+  <!-- 深色圆角矩形背景（缩小后的） -->
+  <rect x="128" y="128" width="768" height="768" rx="172" ry="172" fill="url(#bg)"/>
+
+  <!-- 背景微光 -->
+  <ellipse cx="512" cy="440" rx="220" ry="150" fill="#7C3AED" opacity="0.15"/>
+
+  <!-- 声波弧线 左 -->
+  <path d="M 354 512 Q 330 468 330 415 Q 330 362 354 318"
+        fill="none" stroke="#A78BFA" stroke-width="22" stroke-linecap="round" opacity="0.55"/>
+  <path d="M 308 545 Q 272 460 272 415 Q 272 368 308 283"
+        fill="none" stroke="#7C3AED" stroke-width="17" stroke-linecap="round" opacity="0.35"/>
+
+  <!-- 声波弧线 右 -->
+  <path d="M 670 512 Q 694 468 694 415 Q 694 362 670 318"
+        fill="none" stroke="#A78BFA" stroke-width="22" stroke-linecap="round" opacity="0.55"/>
+  <path d="M 716 545 Q 752 460 752 415 Q 752 368 716 283"
+        fill="none" stroke="#7C3AED" stroke-width="17" stroke-linecap="round" opacity="0.35"/>
+
+  <!-- 麦克风主体 白色描边 -->
+  <rect x="437" y="248" width="150" height="234" rx="75" ry="75"
+        fill="none" stroke="white" stroke-width="14" opacity="0.9"/>
+  <!-- 麦克风主体 填充 -->
+  <rect x="444" y="255" width="136" height="220" rx="68" ry="68" fill="url(#micGrad)" filter="url(#glow)"/>
+  <!-- 高光 -->
+  <rect x="462" y="272" width="54" height="90" rx="27" ry="27" fill="white" opacity="0.18"/>
+
+  <!-- 底座弧形 白色描边 -->
+  <path d="M 512 512 Q 400 512 382 410"
+        fill="none" stroke="white" stroke-width="14" stroke-linecap="round" opacity="0.9"/>
+  <path d="M 512 512 Q 624 512 642 410"
+        fill="none" stroke="white" stroke-width="14" stroke-linecap="round" opacity="0.9"/>
+  <!-- 底座弧形 主色 -->
+  <path d="M 512 510 Q 402 510 384 412"
+        fill="none" stroke="#A78BFA" stroke-width="26" stroke-linecap="round"/>
+  <path d="M 512 510 Q 622 510 640 412"
+        fill="none" stroke="#A78BFA" stroke-width="26" stroke-linecap="round"/>
+
+  <!-- 竖杆 白色描边 -->
+  <rect x="497" y="508" width="30" height="82" rx="15"
+        fill="none" stroke="white" stroke-width="10" opacity="0.9"/>
+  <!-- 竖杆 填充 -->
+  <rect x="502" y="513" width="20" height="72" rx="10" fill="#A78BFA"/>
+
+  <!-- 横杆 白色描边 -->
+  <rect x="394" y="584" width="236" height="28" rx="14"
+        fill="none" stroke="white" stroke-width="10" opacity="0.9"/>
+  <!-- 横杆 填充 -->
+  <rect x="399" y="589" width="226" height="18" rx="9" fill="#A78BFA"/>
+
+  <!-- 波形柱 (底部) -->
+  <rect x="392" y="656" width="22" height="56" rx="11" fill="#60A5FA" opacity="0.75"/>
+  <rect x="428" y="638" width="22" height="74" rx="11" fill="#A78BFA" opacity="0.88"/>
+  <rect x="464" y="624" width="22" height="88" rx="11" fill="#C4B5FD"/>
+  <rect x="500" y="618" width="24" height="94" rx="12" fill="white" opacity="0.95"/>
+  <rect x="538" y="624" width="22" height="88" rx="11" fill="#C4B5FD"/>
+  <rect x="574" y="638" width="22" height="74" rx="11" fill="#A78BFA" opacity="0.88"/>
+  <rect x="610" y="656" width="22" height="56" rx="11" fill="#60A5FA" opacity="0.75"/>
+</svg>
